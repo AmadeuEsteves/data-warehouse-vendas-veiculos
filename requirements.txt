@@ -1,0 +1,8 @@
+polars
+duckdb
+adbc-driver-manager
+pyarrow
+sqlalchemy
+pydantic
+pydantic-settings
+pytest
