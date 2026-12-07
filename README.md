@@ -1,4 +1,4 @@
-# Data Warehouse de Vendas de Veículos ( Versão Inicial)
+# Data Warehouse de Vendas de Veículos
 
 Pipeline de Engenharia de Dados (ETL) para uma rede de concessionárias, transformando dados transacionais (OLTP) em um modelo dimensional (OLAP) para Business Intelligence (BI).
 
