@@ -29,6 +29,7 @@ Toda a modelagem e regras de negócio estão documentadas na pasta `docs/`:
 ## Como Executar
 
 ### 1. Configuração do Ambiente
+```bash
 
 git clone https://github.com/AmadeuEsteves/data-warehouse-vendas-veiculos.git
 cd data-warehouse-vendas-veiculos
