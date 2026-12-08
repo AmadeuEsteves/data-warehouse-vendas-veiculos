@@ -134,7 +134,8 @@ class FactTransformer:
             "qt", "vl_bruto", "vl_desconto", "vl_icms", "vl_receita_liquida",
             "vl_custo", "vl_lucro_bruto", "vl_comissao", "vl_lucro_liquido",
             "vl_lucro_alvo", "vl_desvio_meta",
-            "pc_icms_aplicado", "pc_margem_alvo", "pc_margem_real"
+            "pc_icms_aplicado", "pc_margem_alvo", "pc_margem_real",
+            "pc_comissao_aplicada" 
         ])
 
         logger.info(f"Tabela Fato construída com sucesso. Shape: {df_fato_final.shape}")
