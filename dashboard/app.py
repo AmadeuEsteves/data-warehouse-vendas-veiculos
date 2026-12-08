@@ -15,7 +15,7 @@ def load_data(query: str) -> pl.DataFrame:
     # Usa a função do próprio Polars para ler do DuckDB
     df = pl.read_database(query, connection=con)
     con.close()
-    return df
+    return df 
 
 @st.cache_data
 def load_data(query: str) -> pl.DataFrame:

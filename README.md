@@ -40,24 +40,27 @@ python -m venv .venv
 
 pip install -r requirements.txt
 
-
 ### 2. Gerar a Base de Dados (Origem)
 O arquivo é gerado em data/source/revenda.db.
 
 python scripts/seed_database.py
-
 
 ### 3. Executar o Pipeline ETL
 O tempo esperado de execução é de aproximadamente 5 segundos.
 
 python -m src.main
 
-### 4. Visualizar os Dados (DuckDB)
+### 4. Visualizar os Dados (DuckDB) 
 O Data Warehouse é gerado em data/target/revenda_dw.duckdb. Para visualizá-lo, utilize a UI nativa do DuckDB ou o DBeaver:
 
 duckdb data/target/revenda_dw.duckdb -ui
 
-### Como Executar os Testes
+### 5. Rodar o Dashboard de BI
+Para abrir a interface interativa no navegador:
+
+streamlit run dashboard/app.py
+
+### 6. Como Executar os Testes
 O projeto possui uma suíte de testes unitários e de integração para garantir a integridade das regras de negócio e a volumetria dos dados.
 
 # Rodar todos os testes
